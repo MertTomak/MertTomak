@@ -37,4 +37,4 @@ Student at İstinye University. I build agent systems, local-first apps and appl
 
 ## Tools I use most
 
-TypeScript, Python, C#, React and Next.js, Node.js, SQL (SQLite, PostgreSQL, SQL Server), PyTorch and Hugging Face, Claude Code (subagents, skills, hooks, MCP), GitHub Actions.
+TypeScript, Python, C#, C++, React and Next.js, Node.js, SQL (SQLite, PostgreSQL, SQL Server), PyTorch and Hugging Face, Claude Code (subagents, skills, hooks, MCP), GitHub Actions.
