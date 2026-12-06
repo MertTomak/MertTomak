@@ -18,6 +18,13 @@ Student at İstinye University. I build agent systems, local-first apps and appl
 - CI fails if eval results drop below the baseline.
 - *TypeScript · SQLite FTS5 · transformers.js · MCP*
 
+**[phantom-api](https://github.com/MertTomak/phantom-api)**: finds calls to library APIs that don't exist in Python code, the kind LLMs invent.
+- It reads code or a markdown answer without running it and suggests the real name (`np.linalg.mean` → `numpy.mean`).
+- The standard library is checked at runtime, and NumPy, pandas, Matplotlib, PyTorch, scikit-learn and SciPy against their documentation indexes.
+- On a held-out set of real code it raised 1 false alarm in 242 API references. It caught 87% of 53 LLM-style hallucinations.
+- CLI and MCP server, no dependencies, and CI blocks changes that make it noisier or blinder.
+- *Python · ast · MCP*
+
 **[tavern-dashboard](https://github.com/MertTomak/tavern-dashboard)**: a local-first Hearthstone stats app for the Mac ([live demo](https://tavern-dashboard.vercel.app)).
 - It records games from the game's own log files and shows archetype-level matchups.
 - Insights are written in plain sentences and stay quiet when there isn't enough data.
